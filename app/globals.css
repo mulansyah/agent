@@ -1,0 +1,155 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-body), system-ui, sans-serif;
+    background-color: #f8f9fa;
+    color: #111315;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display), system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  code, pre, kbd, samp {
+    font-family: var(--font-mono), ui-monospace, monospace;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Editorial Markdown reading surface */
+.repo-prose {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: #1f2328;
+  max-width: 72ch;
+}
+
+.repo-prose h1 {
+  font-size: 1.875rem;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #0b0d0f;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 1.5rem;
+}
+
+.repo-prose h2 {
+  font-size: 1.35rem;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: #111315;
+  margin-top: 2.25rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid #f0f2f4;
+}
+
+.repo-prose h3 {
+  font-size: 1.075rem;
+  font-weight: 600;
+  color: #1f2328;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.repo-prose p {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.repo-prose ul, .repo-prose ol {
+  margin-top: 0.5rem;
+  margin-bottom: 0.9rem;
+  padding-left: 1.4rem;
+}
+
+.repo-prose li {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.repo-prose pre {
+  background-color: #111318;
+  color: #e6edf3;
+  border-radius: 0.5rem;
+  padding: 1rem 1.15rem;
+  overflow-x: auto;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  margin: 1rem 0;
+  border: 1px solid #1f242c;
+}
+
+.repo-prose code:not(pre code) {
+  background-color: #eef1f4;
+  color: #111315;
+  font-size: 0.825em;
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.25rem;
+  font-weight: 500;
+}
+
+.repo-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.25rem 0;
+  font-size: 0.85rem;
+  display: block;
+  overflow-x: auto;
+}
+
+.repo-prose th {
+  text-align: left;
+  font-weight: 600;
+  color: #111315;
+  background-color: #f4f6f8;
+  border-bottom: 1px solid #d1d5db;
+  padding: 0.6rem 0.75rem;
+  white-space: nowrap;
+}
+
+.repo-prose td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid #eceff2;
+  vertical-align: top;
+}
+
+.repo-prose blockquote {
+  margin: 1rem 0;
+  padding: 0.75rem 1rem;
+  background-color: #f4f6f8;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  color: #374151;
+}
+
+.repo-prose hr {
+  border: 0;
+  border-top: 1px solid #e5e7eb;
+  margin: 2rem 0;
+}
+
+.repo-prose a {
+  color: #0071e3;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.repo-prose a:hover {
+  color: #0058b0;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "TRX Creative Repo",
+  "description": "External Markdown knowledge repository and integration console for the @appletheexchangetrx autonomous Instagram Feed image-generation agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
